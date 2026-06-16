@@ -15,8 +15,7 @@ Centronicsインターフェースを採用し、自作Z80 CP/Mシステムと�
 
 ## Tested Software
 
-- WordStar 4
-- VDE 2.66
+- TE Editor
 - MBASIC
 - Zork
 - Rogue
