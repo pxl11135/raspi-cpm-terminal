@@ -134,6 +134,7 @@ RPi.GPIOを読み込めない場合も自動的にデモモードになります
 | `console3_tvi925.py` | Terminal software / 端末ソフトウェア |
 | `ラズパイインターフェース回路.pdf` | Interface schematic / インターフェース回路図 |
 | `README.md` | Project documentation / プロジェクト説明 |
+| `LICENSE` | MIT License / MITライセンス |
 
 ## Related Project / 関連プロジェクト
 
