@@ -143,9 +143,15 @@ RPi.GPIOを読み込めない場合も自動的にデモモードになります
 
 Copyright (c) 2026 Jun Watanabe
 
-著者オリジナルのソースコードはMITライセンスで公開する予定です。正式なライセンス文書は公開前に追加します。第三者のソフトウェアやライブラリはそれぞれのライセンス条件に従います。
+著者オリジナルのソースコードはMITライセンスで公開します。
+詳細は [LICENSE](LICENSE) を参照してください。
 
-The author's original source code is intended to be released under the MIT License. The formal license file will be added before publication. Third-party software and libraries remain subject to their respective license terms.
+第三者のソフトウェアやライブラリは、それぞれのライセンス条件に従います。
+
+The author's original source code is released under the MIT License.
+See [LICENSE](LICENSE) for details.
+
+Third-party software and libraries remain subject to their respective license terms.
 
 ## AI Assistance / AIの活用
 
